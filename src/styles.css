@@ -1,0 +1,531 @@
+/* styles.css */
+
+/* Header Styles */
+.header {
+    background-color: #5b41da;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+  }
+  
+  .header-title {
+    font-size: 24px;
+  }
+  
+  .header-nav {
+    margin-top: 20px;
+  }
+  
+  .header-list {
+    list-style: none;
+    padding: 0;
+  }
+  .header-list li a {
+    text-decoration: none; /* it Removes the underline */
+  }
+  
+  .header-list li {
+    display: inline-block;
+    margin-right: 20px;
+    transition: transform 0.2s;
+    text-decoration: none; 
+  }
+  .header-list li:hover {
+    transform: scale(1.1); /* Increase the size when hovered */
+    cursor: pointer;
+  }
+  
+  .header-list a {
+    color: #fff;
+    text-decoration: none;
+  }
+  
+  .header-list a:hover {
+    text-decoration: underline;
+  }
+/* Style for login link */
+.login-link {
+    border: 1px solid #eeeff0;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #007bff;
+  }
+  
+  /* Hover effect for the login link */
+  .login-link:hover {
+    background-color: #007bff;
+    color: #fff;
+  }
+  
+
+/* Style for the About page with increased contrast */
+.about {
+    margin: 40px auto;
+    max-width: 800px;
+    padding: 20px;
+    background-color: #b7acac; /* Dark background */
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    color: #fff; /* Light text color */
+  }
+  
+  /* Style for the About title */
+  .about-title {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #3d3838; /* Light title color */
+  }
+  
+  /* Style for the About content */
+  .about-content {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #4a4747; /* Light content text color */
+  }
+  
+  /* Style for the team members list */
+  .about-content ul {
+    list-style-type: disc;
+    margin-left: 20px;
+  }
+  
+  /* Style for team member names */
+  .about-content li {
+    margin-bottom: 5px;
+    color: #fff; 
+  }
+ 
+  
+.blog-post {
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    margin: 20px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Style for blog post title */
+  .blog-post h2 {
+    font-size: 24px;
+    color: #333;
+  }
+  
+  /* Style for published date */
+  .blog-post p {
+    color: #888;
+    font-size: 14px;
+  }
+  
+  /* Style for blog post content */
+  .blog-post div {
+    margin-top: 20px;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  
+  /* Style for comment section */
+  .comment-section {
+    margin-top: 40px;
+  }
+  
+  /* Style for comment title */
+  .comment-section h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  
+  /* Style for comment list */
+  .comment-list {
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    padding: 10px;
+  }
+  
+  /* Style for individual comments */
+  .comment {
+    margin-bottom: 10px;
+  }
+  
+  /* Style for comment author's name */
+  .comment-author {
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  
+  /* Style for comment text */
+  .comment-text {
+    margin-left: 20px;
+  }
+  .comment-textarea {
+    width: 40%;
+    height: 70px; /* Adjust the height as needed */
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    resize: none;
+  }
+  .comment-container {
+    display: flex;
+    flex-direction: column; /* Arrange items vertically */
+  }
+  .comment-button {
+    width: 110px;
+    padding: 10px;
+    margin-top: 10px; /* Add space between comment box and button */
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  /* Hover effect for the button */
+  .comment-button:hover {
+    background-color: #0056b3;
+  }
+ 
+  
+  .login-container h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .input-container {
+    margin-bottom: 15px;
+  }
+  
+  .input-container input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+  
+  .login-button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+  }
+  
+  .login-button:hover {
+    background-color: #0056b3;
+  }
+/* Add styles for the links */
+.signup-forgot-password {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+  }
+  
+  .signup-forgot-password a {
+    text-decoration: none;
+    color: #007bff; 
+    font-weight: bold;
+    transition: color 0.3s ease; 
+  
+    /* Style the links on hover */
+    &:hover {
+      color: #fc1212; 
+    }
+  }
+   /* styles.css */
+/* Style for the entire WriteBlog container */
+.write-blog-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #dedada;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Style for the WriteBlog title input */
+  .write-blog-container input[type="text"] {
+    width: 35%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #b1acac;
+    border-radius: 5px;
+  }
+  
+  /* Style for the WriteBlog content textarea */
+  .write-blog-container textarea {
+    width: 70%;
+    height: 300px;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #b6b2b2;
+    border-radius: 5px;
+  }
+  
+  /* Style for the Post Blog and Cancel buttons */
+  .write-blog-container .post-button {
+    padding: 8px 12px; 
+    font-size: 14px; 
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+  }
+ 
+  .button-container {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  
+  .write-blog-container .post-button:hover,
+  .write-blog-container .cancel-button:hover {
+    background-color: #0056b3;
+  }
+
+
+.category-container {
+  text-align: center;
+  margin-top: 20px;
+}
+.category-name{
+  color: rgb(17, 17, 17);
+  font-size: 24px; 
+  font-weight: bold; 
+  font-family: 'Montserrat', sans-serif;
+  text-shadow: 
+  -3px -3px 0 #f9f5f5, 
+  3px -3px 0 #f1ebeb, 
+  -3px 3px 0 #f4eded, 
+  3px 3px 0 #f8f4f4;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px; 
+}
+
+.category-box {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  text-align: center;
+  width: 225px;
+  height: 150px; 
+  background-size: cover; 
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.2s ease;
+}
+
+.category-box:hover {
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr); 
+  }
+}
+
+
+/* styles.css */
+.tags-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.tag {
+  padding: 5px 10px;
+  background-color: #656667;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.tag:hover {
+  background-color: #656667;
+}
+/* styles.css */
+.blog-post-tags {
+  margin-top: 10px;
+}
+
+.blog-post-tag {
+  display: inline-block;
+  margin-right: 5px;
+  padding: 5px 10px;
+  background-color: #656667;
+  color: #fff;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.blog-post-tag:hover {
+  background-color: #0056b3;
+}
+
+/* styles.css */
+
+/* ... (your existing styles) ... */
+
+/* Style for the entire BlogList container */
+.blog-list {
+  background-color: #f5f5f5;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Style for the BlogList title */
+.blog-list-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #b7acac;
+}
+
+/* Style for each individual blog post */
+.blog-post {
+  background-color: #fff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Style for blog post title */
+.blog-post h3 a {
+  color: #333;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+/* Hover effect for blog post title */
+.blog-post h3 a:hover {
+  text-decoration: underline;
+}
+
+/* Style for published date */
+.blog-post-date {
+  color: #888;
+  font-size: 14px;
+}
+
+/* Style for blog post tags */
+.blog-post-tags {
+  margin-top: 10px;
+}
+
+/* Style for individual blog post tag */
+.blog-post-tag {
+  background-color: #6f7070;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 3px;
+  margin-right: 5px;
+  font-size: 12px;
+  display: inline-block;
+}
+
+.blog-post-tag:hover {
+  background-color: #0056b3;
+}
+
+/* ... (your existing styles) ... */
+
+  /* Style for the footer */
+.footer {
+  background-color: #333;
+  color: #fff;
+  padding: 20px 0;
+}
+
+/* Style for the footer content */
+.footer-content {
+  display: flex;
+  justify-content: space-around;
+}
+
+/* Style for the footer sections */
+.footer-section {
+  text-align: center;
+}
+
+/* Style for contact information */
+.footer-section h4 {
+  font-size: 18px;
+}
+
+/* Style for social media icons */
+.social-icons {
+  list-style: none;
+  padding: 0;
+}
+
+.social-icons li {
+  margin-bottom: 10px;
+}
+
+.social-icons a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.social-icons a:hover {
+  text-decoration: underline;
+}
+
+/* Style for the footer bottom */
+.footer-bottom {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 14px;
+}
+/* styles.css */
+.login-container {
+  background-color: #f0f0f0;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.blog-list{
+ 
+  background-image: url('https://images.pexels.com/photos/66997/pexels-photo-66997.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+   
+}
+
+
+
+
+
+
+     
+  
